@@ -9,3 +9,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 Statuses under `fixture/` are demonstration data. No GitHub Actions jobs run in this repository.
+
+## Retired prototype
+
+The fictional Prism Annex prototype is archived and does not appear in the sample catalog.
